@@ -67,10 +67,6 @@ plt.plot(y_test_inv, label="Actual")
 plt.plot(pred_test_inv, label="LSTM+Attention")
 (Include plot image if available)
 
-Project PDF Report
-A detailed PDF report is included:
-📄 project_report.pdf
-
 Contributing
 Pull requests are welcome. For major changes, open an issue first to discuss.
 
